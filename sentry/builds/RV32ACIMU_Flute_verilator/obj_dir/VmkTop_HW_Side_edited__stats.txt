@@ -1,0 +1,1007 @@
+Verilator Statistics Report
+
+Information:
+  Verilator 4.028 2020-02-06 rev v4.026-92-g890cecc1
+  Arguments: -IVerilog_RTL -I../../src_bsc_lib_RTL --stats -O3 -CFLAGS -O3 -LDFLAGS -static --x-assign fast --x-initial fast --noassert --trace --trace-depth 99 -CFLAGS -DVM_TRACE --cc mkTop_HW_Side_edited.v --exe sim_main.cpp ../../src_Testbench/Top/C_Imported_Functions.c
+
+Global Statistics:
+
+  Assertions, assert immediate statements                  0
+  Assertions, assert non-immediate statements              0
+  Assertions, cover statements                             0
+  Assertions, full/parallel case                           0
+  Optimizations, Cases complex                           346
+  Optimizations, Cases parallelized                      195
+  Optimizations, Clocker decomposed vectors                0
+  Optimizations, Clocker seen vectors                      0
+  Optimizations, Combined CFuncs                           0
+  Optimizations, Delayed shared-sets                       3
+  Optimizations, Gate assign merged                        0
+  Optimizations, Gate inputs replaced                  83924
+  Optimizations, Gate sigs deduped                         0
+  Optimizations, Gate sigs deleted                     30048
+  Optimizations, Inline unsupported                        0
+  Optimizations, Inlined cells                           659
+  Optimizations, Lifetime assign deletions               725
+  Optimizations, Lifetime constant prop                  797
+  Optimizations, Lifetime postassign deletions          1057
+  Optimizations, Reloop iterations                       128
+  Optimizations, Reloops                                   2
+  Optimizations, Split always                            426
+  Optimizations, Split always                              0
+  Optimizations, Substituted temps                      9522
+  Optimizations, Tables created                            0
+  Optimizations, Unrolled Iterations                     546
+  Optimizations, Unrolled Loops                           55
+  Optimizations, Vars localized                          861
+  Optimizations, isolate_assignments blocks                0
+  Order, cut, EDGE_COMBOCUT                                2
+  Order, cut, VERTEX_VARSTD                                2
+  Tracing, Ignored signals                              2259
+  Tracing, Traced signals                              31881
+  Tracing, Unique changing signals                     13370
+  Tracing, Unique trace codes                         132096
+  Tracing, Unique traced signals                       14134
+  Tristate, Tristate resolved nets                        32
+  Unknowns, variables created                              0
+  Unrolling gave up, Unable to simulate loop               4
+  Warnings, Suppressed ASSIGNDLY                           1
+  Warnings, Suppressed CASEINCOMPLETE                     93
+  Warnings, Suppressed CMPCONST                           12
+  Warnings, Suppressed DECLFILENAME                        5
+  Warnings, Suppressed IMPERFECTSCH                        1
+  Warnings, Suppressed INITIALDLY                         96
+  Warnings, Suppressed PINCONNECTEMPTY                   377
+  Warnings, Suppressed STMTDLY                           356
+  Warnings, Suppressed UNDRIVEN                           65
+  Warnings, Suppressed UNSIGNED                           18
+  Warnings, Suppressed UNUSED                           1326
+  Warnings, Suppressed WIDTH                              50
+
+Performance Statistics:
+
+  Stage, Elapsed time (sec), 001_cells              0.000000
+  Stage, Elapsed time (sec), 002_linkparse          0.061496
+  Stage, Elapsed time (sec), 003_linkdot            0.105483
+  Stage, Elapsed time (sec), 004_linkresolve        0.031539
+  Stage, Elapsed time (sec), 005_linklvalue         0.009086
+  Stage, Elapsed time (sec), 006_link               0.008921
+  Stage, Elapsed time (sec), 007_param              0.029237
+  Stage, Elapsed time (sec), 008_paramlink          0.075992
+  Stage, Elapsed time (sec), 009_deadModules        0.015395
+  Stage, Elapsed time (sec), 010_width              0.074559
+  Stage, Elapsed time (sec), 011_widthcommit        0.029250
+  Stage, Elapsed time (sec), 012_const              0.011827
+  Stage, Elapsed time (sec), 013_assertpre          0.042307
+  Stage, Elapsed time (sec), 014_assert             0.010435
+  Stage, Elapsed time (sec), 015_wraptop            0.000055
+  Stage, Elapsed time (sec), 016_const              0.029930
+  Stage, Elapsed time (sec), 017_dearray            0.009770
+  Stage, Elapsed time (sec), 018_linkdot            0.097761
+  Stage, Elapsed time (sec), 019_begin              0.028434
+  Stage, Elapsed time (sec), 020_tristate           0.061963
+  Stage, Elapsed time (sec), 021_unknown            0.018314
+  Stage, Elapsed time (sec), 022_inline             0.656217
+  Stage, Elapsed time (sec), 023_linkdot            0.102061
+  Stage, Elapsed time (sec), 024_const              0.022424
+  Stage, Elapsed time (sec), 025_deadDtypes         0.026270
+  Stage, Elapsed time (sec), 026_inst               0.003993
+  Stage, Elapsed time (sec), 027_const              0.014908
+  Stage, Elapsed time (sec), 028_scope              0.254718
+  Stage, Elapsed time (sec), 029_linkdot            0.116350
+  Stage, Elapsed time (sec), 030_const              0.024748
+  Stage, Elapsed time (sec), 031_deadDtypesScoped   0.043874
+  Stage, Elapsed time (sec), 032_case               0.069337
+  Stage, Elapsed time (sec), 033_task               0.046526
+  Stage, Elapsed time (sec), 034_name               0.038114
+  Stage, Elapsed time (sec), 035_unroll             0.030565
+  Stage, Elapsed time (sec), 036_slice              0.021052
+  Stage, Elapsed time (sec), 037_const              0.070430
+  Stage, Elapsed time (sec), 038_life               0.024024
+  Stage, Elapsed time (sec), 039_table              0.015863
+  Stage, Elapsed time (sec), 040_const              0.027375
+  Stage, Elapsed time (sec), 041_deadDtypesScoped   0.039254
+  Stage, Elapsed time (sec), 042_active             0.068888
+  Stage, Elapsed time (sec), 043_split              0.128588
+  Stage, Elapsed time (sec), 044_splitas            0.016379
+  Stage, Elapsed time (sec), 045_tracedecl          0.088548
+  Stage, Elapsed time (sec), 046_gate               0.597508
+  Stage, Elapsed time (sec), 047_const              0.042443
+  Stage, Elapsed time (sec), 048_deadAllScoped      0.063487
+  Stage, Elapsed time (sec), 049_reorder            0.173308
+  Stage, Elapsed time (sec), 050_delayed            0.030551
+  Stage, Elapsed time (sec), 051_activetop          0.080046
+  Stage, Elapsed time (sec), 052_order              0.220122
+  Stage, Elapsed time (sec), 053_genclk             0.049601
+  Stage, Elapsed time (sec), 054_clock              0.053613
+  Stage, Elapsed time (sec), 055_const              0.043725
+  Stage, Elapsed time (sec), 056_life               0.036286
+  Stage, Elapsed time (sec), 057_life_post          0.087793
+  Stage, Elapsed time (sec), 058_const              0.043818
+  Stage, Elapsed time (sec), 059_deadAllScoped      0.055234
+  Stage, Elapsed time (sec), 060_changed            0.011197
+  Stage, Elapsed time (sec), 061_trace              0.274958
+  Stage, Elapsed time (sec), 062_descope            0.100999
+  Stage, Elapsed time (sec), 063_localize           0.070799
+  Stage, Elapsed time (sec), 064_combine            0.054621
+  Stage, Elapsed time (sec), 065_const              0.048159
+  Stage, Elapsed time (sec), 066_deadAll            0.038528
+  Stage, Elapsed time (sec), 067_clean              0.069141
+  Stage, Elapsed time (sec), 068_premit             0.047878
+  Stage, Elapsed time (sec), 069_expand             0.111262
+  Stage, Elapsed time (sec), 070_const_cpp          0.131972
+  Stage, Elapsed time (sec), 071_subst              0.117096
+  Stage, Elapsed time (sec), 072_const_cpp          0.072053
+  Stage, Elapsed time (sec), 073_deadAll            0.062881
+  Stage, Elapsed time (sec), 074_reloop             0.011113
+  Stage, Elapsed time (sec), 075_depth              0.046152
+  Stage, Elapsed time (sec), 076_cast               0.126755
+  Stage, Elapsed time (sec), 077_cuse               0.002949
+  Stage, Memory (MB), 001_cells                    132.500000
+  Stage, Memory (MB), 002_linkparse                147.195312
+  Stage, Memory (MB), 003_linkdot                  168.980469
+  Stage, Memory (MB), 004_linkresolve              168.980469
+  Stage, Memory (MB), 005_linklvalue               168.980469
+  Stage, Memory (MB), 006_link                     168.980469
+  Stage, Memory (MB), 007_param                    169.402344
+  Stage, Memory (MB), 008_paramlink                170.246094
+  Stage, Memory (MB), 009_deadModules              170.246094
+  Stage, Memory (MB), 010_width                    170.246094
+  Stage, Memory (MB), 011_widthcommit              170.246094
+  Stage, Memory (MB), 012_const                    170.246094
+  Stage, Memory (MB), 013_assertpre                170.246094
+  Stage, Memory (MB), 014_assert                   170.246094
+  Stage, Memory (MB), 015_wraptop                  170.246094
+  Stage, Memory (MB), 016_const                    170.246094
+  Stage, Memory (MB), 017_dearray                  170.246094
+  Stage, Memory (MB), 018_linkdot                  171.589844
+  Stage, Memory (MB), 019_begin                    171.589844
+  Stage, Memory (MB), 020_tristate                 171.589844
+  Stage, Memory (MB), 021_unknown                  171.589844
+  Stage, Memory (MB), 022_inline                   759.660156
+  Stage, Memory (MB), 023_linkdot                  759.660156
+  Stage, Memory (MB), 024_const                    759.660156
+  Stage, Memory (MB), 025_deadDtypes               759.660156
+  Stage, Memory (MB), 026_inst                     759.660156
+  Stage, Memory (MB), 027_const                    759.660156
+  Stage, Memory (MB), 028_scope                    759.660156
+  Stage, Memory (MB), 029_linkdot                  759.660156
+  Stage, Memory (MB), 030_const                    759.660156
+  Stage, Memory (MB), 031_deadDtypesScoped         759.660156
+  Stage, Memory (MB), 032_case                     759.660156
+  Stage, Memory (MB), 033_task                     759.660156
+  Stage, Memory (MB), 034_name                     759.660156
+  Stage, Memory (MB), 035_unroll                   759.660156
+  Stage, Memory (MB), 036_slice                    759.660156
+  Stage, Memory (MB), 037_const                    759.660156
+  Stage, Memory (MB), 038_life                     759.660156
+  Stage, Memory (MB), 039_table                    759.660156
+  Stage, Memory (MB), 040_const                    759.660156
+  Stage, Memory (MB), 041_deadDtypesScoped         759.660156
+  Stage, Memory (MB), 042_active                   759.660156
+  Stage, Memory (MB), 043_split                    759.660156
+  Stage, Memory (MB), 044_splitas                  759.660156
+  Stage, Memory (MB), 045_tracedecl                759.660156
+  Stage, Memory (MB), 046_gate                     759.660156
+  Stage, Memory (MB), 047_const                    759.660156
+  Stage, Memory (MB), 048_deadAllScoped            759.660156
+  Stage, Memory (MB), 049_reorder                  759.660156
+  Stage, Memory (MB), 050_delayed                  759.660156
+  Stage, Memory (MB), 051_activetop                759.660156
+  Stage, Memory (MB), 052_order                    759.667969
+  Stage, Memory (MB), 053_genclk                   759.667969
+  Stage, Memory (MB), 054_clock                    759.667969
+  Stage, Memory (MB), 055_const                    759.667969
+  Stage, Memory (MB), 056_life                     759.667969
+  Stage, Memory (MB), 057_life_post                759.667969
+  Stage, Memory (MB), 058_const                    759.667969
+  Stage, Memory (MB), 059_deadAllScoped            759.667969
+  Stage, Memory (MB), 060_changed                  759.667969
+  Stage, Memory (MB), 061_trace                    759.667969
+  Stage, Memory (MB), 062_descope                  759.667969
+  Stage, Memory (MB), 063_localize                 759.667969
+  Stage, Memory (MB), 064_combine                  759.667969
+  Stage, Memory (MB), 065_const                    759.667969
+  Stage, Memory (MB), 066_deadAll                  759.667969
+  Stage, Memory (MB), 067_clean                    759.667969
+  Stage, Memory (MB), 068_premit                   759.667969
+  Stage, Memory (MB), 069_expand                   759.667969
+  Stage, Memory (MB), 070_const_cpp                759.667969
+  Stage, Memory (MB), 071_subst                    759.667969
+  Stage, Memory (MB), 072_const_cpp                759.667969
+  Stage, Memory (MB), 073_deadAll                  759.667969
+  Stage, Memory (MB), 074_reloop                   759.667969
+  Stage, Memory (MB), 075_depth                    759.667969
+  Stage, Memory (MB), 076_cast                     759.667969
+  Stage, Memory (MB), 077_cuse                     759.667969
+
+Stage Statistics:
+  Stat                                       Link       PreOrder   Scoped     Final      Final_Fast
+  --------                                   -------    -------    -------    -------    -------  
+
+  Branch prediction,                           11669      15177      15172       9332       9158
+  Branch prediction, VL_UNLIKELY                                        10       5852       5840
+
+  Instruction count, TOTAL                    772803    5071862    5093185    5526077     892472
+  Instruction count, fast critical                 0     743042    1257199    1536373     786144
+
+  Node count, ACTIVE                                       1610
+  Node count, ADD                                655       3009       3194       3512       1143
+  Node count, ALWAYS                             490       2789
+  Node count, ALWAYSPOST                                     56
+  Node count, AND                                849      61612      68054     122499      47156
+  Node count, ARG                                  5
+  Node count, ARRAYSEL                                      973        969       1065        384
+  Node count, ASSIGN                            4457       5795       5809      11343       5626
+  Node count, ASSIGNDLY                          788       3866       3866       3579       1231
+  Node count, ASSIGNPOST                                   1547        490        459        459
+  Node count, ASSIGNPRE                                    1654        595        564        564
+  Node count, ASSIGNW                          11806       6564       6535       4893       2446
+  Node count, ATTROF                           12935
+  Node count, BASICDTYPE                       17051        125        126        166
+  Node count, BEGIN                             1086
+  Node count, CASE                               403
+  Node count, CASEITEM                          3378
+  Node count, CCALL                                           6         26         26         11
+  Node count, CCAST                                                            180474      60853
+  Node count, CELL                               620          1          1          1
+  Node count, CFILE                                                                10
+  Node count, CFUNC                                          32         57         60         11
+  Node count, CHANGEDET                                                  2          2
+  Node count, CMATH                                          12         12         12          2
+  Node count, COMMENT                                      2259       5491       5491       2203
+  Node count, CONCAT                            1303      12454      13413
+  Node count, COND                              1631       9216      10458      12290       4963
+  Node count, CONDBOUND                                      93         93         93          1
+  Node count, CONST                            69222     180636     184911     223560      83044
+  Node count, CRESET                                                             6820
+  Node count, CSTMT                                          46         48         50         15
+  Node count, CUSE                                                                  3
+  Node count, DISPLAY                           5307       5836       5836       5836       5835
+  Node count, DIV                                341        361        362        362        359
+  Node count, EQ                                7435      19702      20917      21181       9152
+  Node count, EXTEND                                       1210       1611         74         13
+  Node count, FFLUSH                               1          1          1          1          1
+  Node count, FINISH                               7          5          5          5          5
+  Node count, FUNC                                12
+  Node count, FUNCREF                              2
+  Node count, GENERATE                             5
+  Node count, GENFOR                               4
+  Node count, GENIF                                3
+  Node count, GT                                  83       1637       2297       2393        517
+  Node count, GTE                                 55        780        844        880        268
+  Node count, IF                               11666      15177      15182      15184      14998
+  Node count, INITIAL                             33        373
+  Node count, LOGAND                           24007
+  Node count, LOGNOT                            3374
+  Node count, LOGOR                             3740
+  Node count, LT                                 153       3121       3172       3172       1534
+  Node count, LTE                                232       1515       2158       2166        434
+  Node count, MODDIV                               1          2          3          3          1
+  Node count, MODULE                              73          1          1          1
+  Node count, MUL                                495         20         34         34          5
+  Node count, MULS                                          520        432        760
+  Node count, NEGATE                               3         17         26       2114       1591
+  Node count, NEQ                              18635      10729      11083      11087       5198
+  Node count, NETLIST                              1          1          1          1
+  Node count, NOT                               1737      32983      39791      41763      11513
+  Node count, OR                                1733      24505      33563      62846      19664
+  Node count, PACKAGE                              1          1          1          1
+  Node count, PIN                               6942
+  Node count, RANGE                             5265         23         23         23
+  Node count, READMEM                              2          1          1          1
+  Node count, REDOR                                1          4          4
+  Node count, REPLICATE                          707        947       1129
+  Node count, SCOPE                                           2          2          2
+  Node count, SCOPENAME                          285        725        725        725        725
+  Node count, SEL                                330      57905      60642          1          1
+  Node count, SELBIT                            4484
+  Node count, SELEXTRACT                        8451
+  Node count, SENITEM                           3394          7
+  Node count, SENTREE                            482          6
+  Node count, SFORMATF                          5307       5836       5836       5836       5835
+  Node count, SHIFTL                              12         63         84      29174      11010
+  Node count, SHIFTR                               3         18         30      41516      13814
+  Node count, SIGNED                             361
+  Node count, SUB                                223         64         72         72         27
+  Node count, TASK                                 2
+  Node count, TASKREF                              3
+  Node count, TESTPLUSARGS                         3          3          3          3          3
+  Node count, TEXT                                         7935       7937       7939       7894
+  Node count, TIME                               330        329        329        329        329
+  Node count, TOPSCOPE                                        1          1          1
+  Node count, TRACEDECL                                   31873      31873      31873
+  Node count, TRACEINC                                    31873      27504      27504
+  Node count, TYPETABLE                            1          1          1          1
+  Node count, UNPACKARRAYDTYPE                    16         23         23         23
+  Node count, UNSIGNED                             2
+  Node count, VAR                              16906       8781       7727       8196       1118
+  Node count, VARREF                          115319     199376     214231     253739      91298
+  Node count, VARSCOPE                                     8765       7711
+  Node count, WHILE                                5          4          4          6
+  Node count, WORDSEL                                                           40943      16102
+  Node count, XOR                                407        457        474        482         26
+
+  Node pairs, ACTIVE_ALWAYS                                   4
+  Node pairs, ACTIVE_ALWAYSPOST                              56
+  Node pairs, ACTIVE_ASSIGNPRE                             1547
+  Node pairs, ACTIVE_ASSIGNW                                  2
+  Node pairs, ACTIVE_INITIAL                                  1
+  Node pairs, ADD_ADD                              3
+  Node pairs, ADD_AND                                                            1987        945
+  Node pairs, ADD_CCAST                                                          4109       1282
+  Node pairs, ADD_CONCAT                                   1914       1957
+  Node pairs, ADD_COND                             2          6          8          8          2
+  Node pairs, ADD_CONST                          617       2932       3095         34          8
+  Node pairs, ADD_EXTEND                                     62         84
+  Node pairs, ADD_MUL                            490
+  Node pairs, ADD_MULS                                                            712
+  Node pairs, ADD_OR                                                               28          9
+  Node pairs, ADD_REPLICATE                       13
+  Node pairs, ADD_SEL                                       506        430
+  Node pairs, ADD_SELEXTRACT                       6
+  Node pairs, ADD_SHIFTL                           2          8          8          8          4
+  Node pairs, ADD_VARREF                         177        590        806        138         36
+  Node pairs, ALWAYSPOST_IF                                  56
+  Node pairs, ALWAYS_ASSIGN                                1531
+  Node pairs, ALWAYS_ASSIGNDLY                     5        334
+  Node pairs, ALWAYS_BEGIN                       435
+  Node pairs, ALWAYS_CASE                         42
+  Node pairs, ALWAYS_IF                            8        924
+  Node pairs, ALWAYS_SENTREE                     482
+  Node pairs, AND_ADD                                                            2112        646
+  Node pairs, AND_AND                             64      21294      22610      25408      10140
+  Node pairs, AND_ARRAYSEL                                    3          3         60         54
+  Node pairs, AND_CCAST                                                         56121      22877
+  Node pairs, AND_CMATH                                                             4          1
+  Node pairs, AND_CONCAT                                    930        932
+  Node pairs, AND_COND                                      336        380        991        405
+  Node pairs, AND_CONST                                     920        920      51250      18514
+  Node pairs, AND_EQ                             134      13028      13900      14072       6176
+  Node pairs, AND_EXTEND                                     10         12
+  Node pairs, AND_GT                                        565        694        790        264
+  Node pairs, AND_GTE                                       459        498        504        210
+  Node pairs, AND_LT                                       2961       2980       2980       1470
+  Node pairs, AND_LTE                                       488        602        608        185
+  Node pairs, AND_MULS                                                             24
+  Node pairs, AND_NEGATE                                                         1527       1458
+  Node pairs, AND_NEQ                                      9635       9860       9860       4699
+  Node pairs, AND_NOT                             11      21040      22305      28258       9872
+  Node pairs, AND_OR                                       5974       9012      19631       5437
+  Node pairs, AND_REPLICATE                        4        508        516
+  Node pairs, AND_SEL                                      7929       8416
+  Node pairs, AND_SELBIT                          57
+  Node pairs, AND_SELEXTRACT                      11
+  Node pairs, AND_SHIFTL                                                         9833       4354
+  Node pairs, AND_SHIFTR                                                        15603       4745
+  Node pairs, AND_SUB                                                               4
+  Node pairs, AND_TESTPLUSARGS                                                      3          3
+  Node pairs, AND_VARREF                        1417      37144      42468       2489        841
+  Node pairs, AND_WORDSEL                                                        2818       1961
+  Node pairs, AND_XOR                                                              48
+  Node pairs, ARG_CONST                            2
+  Node pairs, ARG_REPLICATE                        3
+  Node pairs, ARRAYSEL_AND                                                         97         35
+  Node pairs, ARRAYSEL_COND                                   4          4
+  Node pairs, ARRAYSEL_CONST                                729        723        707        182
+  Node pairs, ARRAYSEL_SEL                                   45         47
+  Node pairs, ARRAYSEL_VARREF                              1168       1164       1326        551
+  Node pairs, ASSIGNDLY_ADD                        4          6          6
+  Node pairs, ASSIGNDLY_AND                        2         65         65        630        422
+  Node pairs, ASSIGNDLY_ARRAYSEL                             12         12         10          6
+  Node pairs, ASSIGNDLY_CONCAT                                4          4
+  Node pairs, ASSIGNDLY_COND                       1        263        263        128        125
+  Node pairs, ASSIGNDLY_CONDBOUND                            92         92         92
+  Node pairs, ASSIGNDLY_CONST                    332       2117       2117       2114        348
+  Node pairs, ASSIGNDLY_EQ                         1         47         47         47          1
+  Node pairs, ASSIGNDLY_GT                                    1          1          1          1
+  Node pairs, ASSIGNDLY_LOGNOT                     5
+  Node pairs, ASSIGNDLY_NEQ                                  46         46         46         46
+  Node pairs, ASSIGNDLY_NOT                                 434        434
+  Node pairs, ASSIGNDLY_OR                         3        219        219         55         54
+  Node pairs, ASSIGNDLY_REPLICATE                  6
+  Node pairs, ASSIGNDLY_SEL                                  98         98
+  Node pairs, ASSIGNDLY_SELBIT                    77
+  Node pairs, ASSIGNDLY_SELEXTRACT                67
+  Node pairs, ASSIGNDLY_VARREF                  1030       4328       4328       4034       1459
+  Node pairs, ASSIGNDLY_WORDSEL                                                     1
+  Node pairs, ASSIGNDLY_XOR                       48
+  Node pairs, ASSIGNPOST_VARREF                            3094        980        918        918
+  Node pairs, ASSIGNPRE_CONST                               107        105        105        105
+  Node pairs, ASSIGNPRE_VARREF                             3201       1085       1023       1023
+  Node pairs, ASSIGNW_ADD                        109         20         20         16          8
+  Node pairs, ASSIGNW_AND                         38       2336       2336       2728       1364
+  Node pairs, ASSIGNW_ARRAYSEL                               50         50         42         21
+  Node pairs, ASSIGNW_CCAST                                                        16          8
+  Node pairs, ASSIGNW_CONCAT                                144        139
+  Node pairs, ASSIGNW_COND                      1546        990        990        574        287
+  Node pairs, ASSIGNW_CONST                     1075         48         24
+  Node pairs, ASSIGNW_DIV                          2          2          2          2          1
+  Node pairs, ASSIGNW_EQ                          70         96         96         96         48
+  Node pairs, ASSIGNW_EXTEND                                  6          6
+  Node pairs, ASSIGNW_GT                          11
+  Node pairs, ASSIGNW_GTE                          1          2          2          2          1
+  Node pairs, ASSIGNW_LOGAND                    1211
+  Node pairs, ASSIGNW_LOGNOT                      25
+  Node pairs, ASSIGNW_LOGOR                      983
+  Node pairs, ASSIGNW_LT                          98         58         58         58         29
+  Node pairs, ASSIGNW_LTE                         87         20         20         20         10
+  Node pairs, ASSIGNW_MODDIV                       1
+  Node pairs, ASSIGNW_MUL                          5
+  Node pairs, ASSIGNW_NEGATE                       2
+  Node pairs, ASSIGNW_NEQ                          5          4          4          4          2
+  Node pairs, ASSIGNW_NOT                       1702        614        614
+  Node pairs, ASSIGNW_OR                        1722       1796       1796       1309        654
+  Node pairs, ASSIGNW_REDOR                        1
+  Node pairs, ASSIGNW_REPLICATE                  522
+  Node pairs, ASSIGNW_SEL                                  1832       1808
+  Node pairs, ASSIGNW_SELBIT                     105
+  Node pairs, ASSIGNW_SELEXTRACT                 474
+  Node pairs, ASSIGNW_SHIFTL                       8          4          4          4          2
+  Node pairs, ASSIGNW_SHIFTR                       1
+  Node pairs, ASSIGNW_SUB                         28         46         46         46         23
+  Node pairs, ASSIGNW_VARREF                   13777       5060       5055       4869       2434
+  Node pairs, ASSIGNW_XOR                          3
+  Node pairs, ASSIGN_ADD                          10         46         46          8          1
+  Node pairs, ASSIGN_AND                           1        880        880       1365        552
+  Node pairs, ASSIGN_ARRAYSEL                               542        542        459        117
+  Node pairs, ASSIGN_CCAST                                                        416        336
+  Node pairs, ASSIGN_CMATH                                   12         12          8          1
+  Node pairs, ASSIGN_COND                          3        370        370       1471        831
+  Node pairs, ASSIGN_CONST                      1166       3193       3209       3874       1074
+  Node pairs, ASSIGN_DIV                         330        357        357        357        357
+  Node pairs, ASSIGN_EQ                            1
+  Node pairs, ASSIGN_EXTEND                                   2          2         74         13
+  Node pairs, ASSIGN_FUNCREF                       2
+  Node pairs, ASSIGN_LOGAND                       17
+  Node pairs, ASSIGN_LOGNOT                        8
+  Node pairs, ASSIGN_LOGOR                        16
+  Node pairs, ASSIGN_MUL                                                           29          4
+  Node pairs, ASSIGN_NEQ                           3
+  Node pairs, ASSIGN_NOT                           1         32         32
+  Node pairs, ASSIGN_OR                            2         96         96       2559       1434
+  Node pairs, ASSIGN_REDOR                                    2          2
+  Node pairs, ASSIGN_REPLICATE                    64
+  Node pairs, ASSIGN_SEL                         330        743        743          1          1
+  Node pairs, ASSIGN_SELBIT                       43
+  Node pairs, ASSIGN_SELEXTRACT                  135
+  Node pairs, ASSIGN_TESTPLUSARGS                  3
+  Node pairs, ASSIGN_VARREF                     6779       5267       5279       6683       3424
+  Node pairs, ASSIGN_WORDSEL                                                     5382       3107
+  Node pairs, ASSIGN_XOR                                     48         48
+  Node pairs, ATTROF_VARREF                    12935
+  Node pairs, BASICDTYPE_RANGE                  5249
+  Node pairs, BEGIN_ALWAYS                         2
+  Node pairs, BEGIN_ASSIGN                       445
+  Node pairs, BEGIN_ASSIGNDLY                    125
+  Node pairs, BEGIN_ASSIGNW                        2
+  Node pairs, BEGIN_BEGIN                          4
+  Node pairs, BEGIN_CASE                         358
+  Node pairs, BEGIN_GENFOR                         4
+  Node pairs, BEGIN_GENIF                          1
+  Node pairs, BEGIN_IF                           137
+  Node pairs, BEGIN_VAR                            8
+  Node pairs, CASEITEM_ASSIGN                   3268
+  Node pairs, CASEITEM_ASSIGNDLY                   8
+  Node pairs, CASEITEM_BEGIN                     102
+  Node pairs, CASEITEM_CONST                    2484
+  Node pairs, CASEITEM_LOGOR                       7
+  Node pairs, CASEITEM_SELBIT                      4
+  Node pairs, CASEITEM_VARREF                    524
+  Node pairs, CASE_CASEITEM                      403
+  Node pairs, CASE_CONST                         128
+  Node pairs, CASE_LOGAND                          1
+  Node pairs, CASE_REPLICATE                       2
+  Node pairs, CASE_SELEXTRACT                    136
+  Node pairs, CASE_VARREF                        136
+  Node pairs, CCALL_CCAST                                                           3          3
+  Node pairs, CCALL_CONST                                     2          2          2          2
+  Node pairs, CCALL_EXTEND                                    3          3
+  Node pairs, CCAST_AND                                                          2499       1337
+  Node pairs, CCAST_ARRAYSEL                                                       18          9
+  Node pairs, CCAST_CCAST                                                       15036       3289
+  Node pairs, CCAST_COND                                                           84         24
+  Node pairs, CCAST_CONST                                                        4551       1473
+  Node pairs, CCAST_MUL                                                             3          1
+  Node pairs, CCAST_NEGATE                                                         93         20
+  Node pairs, CCAST_NEQ                                                             2
+  Node pairs, CCAST_OR                                                            783        558
+  Node pairs, CCAST_SHIFTL                                                          5          1
+  Node pairs, CCAST_SHIFTR                                                       7386       2884
+  Node pairs, CCAST_TIME                                                          329        329
+  Node pairs, CCAST_VARREF                                                     136910      48234
+  Node pairs, CCAST_WORDSEL                                                     12775       2694
+  Node pairs, CELL_PIN                           851
+  Node pairs, CFUNC_ASSIGN                                               4          6          2
+  Node pairs, CFUNC_ASSIGNPRE                                            1
+  Node pairs, CFUNC_ASSIGNW                                              4          3          3
+  Node pairs, CFUNC_CCALL                                     1          4          4
+  Node pairs, CFUNC_CHANGEDET                                            1          1
+  Node pairs, CFUNC_COMMENT                                             17         17          2
+  Node pairs, CFUNC_CRESET                                                          1
+  Node pairs, CFUNC_CSTMT                                    14         15         15          5
+  Node pairs, CFUNC_IF                                                   2          3          1
+  Node pairs, CFUNC_TRACEDECL                                 1          1          1
+  Node pairs, CFUNC_TRACEINC                                  1         12         12
+  Node pairs, CFUNC_VAR                                      28         28         34          7
+  Node pairs, CHANGEDET_VARREF                                           2          2
+  Node pairs, CMATH_TEXT                                     12         12         12          2
+  Node pairs, CONCAT_AND                                    133        149
+  Node pairs, CONCAT_CONCAT                      691       3569       3820
+  Node pairs, CONCAT_COND                         22        121        159
+  Node pairs, CONCAT_CONST                       448       7239       7794
+  Node pairs, CONCAT_EQ                                       2          3
+  Node pairs, CONCAT_EXTEND                                 311        392
+  Node pairs, CONCAT_LOGAND                       74
+  Node pairs, CONCAT_LOGNOT                        1
+  Node pairs, CONCAT_LOGOR                         7
+  Node pairs, CONCAT_NOT                          16         52         68
+  Node pairs, CONCAT_OR                                      18         23
+  Node pairs, CONCAT_REPLICATE                    56        371        509
+  Node pairs, CONCAT_SEL                                   8101       8842
+  Node pairs, CONCAT_SELBIT                       67
+  Node pairs, CONCAT_SELEXTRACT                  458
+  Node pairs, CONCAT_VARREF                      766       4991       5067
+  Node pairs, CONDBOUND_ARRAYSEL                             93         93         93          1
+  Node pairs, CONDBOUND_CONST                                93         93         93          1
+  Node pairs, CONDBOUND_GTE                                  93         93         93          1
+  Node pairs, COND_ADD                                      403        462        130         51
+  Node pairs, COND_AND                                     3247       3669       8126       3600
+  Node pairs, COND_ARRAYSEL                                  13         17         16          2
+  Node pairs, COND_CCAST                                                         6503       2418
+  Node pairs, COND_CONCAT                                   746        874
+  Node pairs, COND_COND                           48       6424       7144       7898       3205
+  Node pairs, COND_CONDBOUND                                  1          1          1          1
+  Node pairs, COND_CONST                         316       3015       3750       4374       1323
+  Node pairs, COND_EQ                             69       1021       1192       1244        429
+  Node pairs, COND_EXTEND                                   425        488
+  Node pairs, COND_GT                                        24         29         29         10
+  Node pairs, COND_GTE                             1         43         72        102         11
+  Node pairs, COND_LOGAND                       1186
+  Node pairs, COND_LOGNOT                          3
+  Node pairs, COND_LOGOR                          58
+  Node pairs, COND_LT                              7         36         46         46         13
+  Node pairs, COND_LTE                             4         20         24         24          8
+  Node pairs, COND_NEGATE                          1         15         22         22          4
+  Node pairs, COND_NEQ                             6         26         35         35          9
+  Node pairs, COND_NOT                             3         22         24         24         11
+  Node pairs, COND_OR                                       597        694       1924        658
+  Node pairs, COND_REPLICATE                      25
+  Node pairs, COND_SEL                                     5679       6117
+  Node pairs, COND_SELBIT                       1109
+  Node pairs, COND_SELEXTRACT                    110
+  Node pairs, COND_SHIFTL                                    17         20         62         16
+  Node pairs, COND_SHIFTR                                     5          8       2351       1096
+  Node pairs, COND_SUB                             1         14         18         18          4
+  Node pairs, COND_VARREF                       1946       5845       6658       1517        552
+  Node pairs, COND_WORDSEL                                                       2414       1463
+  Node pairs, COND_XOR                                       10         10         10          5
+  Node pairs, CRESET_VARREF                                                      6820
+  Node pairs, CSTMT_TEXT                                     46         48         50         15
+  Node pairs, DISPLAY_SFORMATF                  5307       5836       5836       5836       5835
+  Node pairs, DIV_ADD                              9
+  Node pairs, DIV_CCAST                                                           357        357
+  Node pairs, DIV_CONST                          340        359        360          3          1
+  Node pairs, DIV_OR                                                                2          1
+  Node pairs, DIV_SEL                                         2          2
+  Node pairs, DIV_SELEXTRACT                       1
+  Node pairs, DIV_VARREF                         332        361        362        362        359
+  Node pairs, EQ_ADD                               1          2          2          2          1
+  Node pairs, EQ_AND                                        920        920      14091       6236
+  Node pairs, EQ_ARRAYSEL                                    18         18         16
+  Node pairs, EQ_CCAST                                                           2189        678
+  Node pairs, EQ_CONCAT                                    4373       4529
+  Node pairs, EQ_COND                                        17         18         14          6
+  Node pairs, EQ_CONST                          7362      19520      20729      20995       9096
+  Node pairs, EQ_EXTEND                                       8         10
+  Node pairs, EQ_LOGNOT                            6
+  Node pairs, EQ_OR                                                              4295       2078
+  Node pairs, EQ_REPLICATE                         4
+  Node pairs, EQ_SEL                                      11999      12739
+  Node pairs, EQ_SELBIT                           11
+  Node pairs, EQ_SELEXTRACT                     4422
+  Node pairs, EQ_VARREF                         3064       2547       2869        760        209
+  Node pairs, EXTEND_AND                                                            8          2
+  Node pairs, EXTEND_CONCAT                                 227        281
+  Node pairs, EXTEND_COND                                    17         28
+  Node pairs, EXTEND_OR                                                             7          1
+  Node pairs, EXTEND_SEL                                    650        872
+  Node pairs, EXTEND_VARREF                                 316        430         55          8
+  Node pairs, EXTEND_WORDSEL                                                        4          2
+  Node pairs, FFLUSH_CONST                         1          1          1          1          1
+  Node pairs, FUNCREF_ARG                          2
+  Node pairs, FUNC_VAR                            24
+  Node pairs, GENERATE_BEGIN                       4
+  Node pairs, GENERATE_GENIF                       1
+  Node pairs, GENFOR_ASSIGN                        8
+  Node pairs, GENFOR_CELL                          3
+  Node pairs, GENFOR_GENIF                         1
+  Node pairs, GENFOR_LT                            4
+  Node pairs, GENIF_BEGIN                          5
+  Node pairs, GENIF_EQ                             6
+  Node pairs, GTE_ADD                                       142        126
+  Node pairs, GTE_AND                                                             573        172
+  Node pairs, GTE_CCAST                                                           180         44
+  Node pairs, GTE_CONCAT                                    205        228
+  Node pairs, GTE_COND                                                             20          2
+  Node pairs, GTE_CONST                           50        770        834        870        263
+  Node pairs, GTE_OR                                                              108         51
+  Node pairs, GTE_SEL                                       254        311
+  Node pairs, GTE_SELEXTRACT                       4
+  Node pairs, GTE_VARREF                          56        189        189          9          4
+  Node pairs, GT_AND                                                              280        105
+  Node pairs, GT_CCAST                                                            194         96
+  Node pairs, GT_COND                                        24         10         10          5
+  Node pairs, GT_CONST                            11       1521       2195       2291        466
+  Node pairs, GT_OR                                                              1804        288
+  Node pairs, GT_SEL                                       1340       1988
+  Node pairs, GT_SELEXTRACT                        2
+  Node pairs, GT_VARREF                          153        389        401        207         74
+  Node pairs, IF_AND                              30      13550      13554      13698       6822
+  Node pairs, IF_ASSIGN                           14        823        821        849        749
+  Node pairs, IF_ASSIGNDLY                       316       2688       2680       2653        868
+  Node pairs, IF_BEGIN                           501
+  Node pairs, IF_CASE                              1
+  Node pairs, IF_CCALL                                        5         20         20         10
+  Node pairs, IF_CSTMT                                                              2
+  Node pairs, IF_DISPLAY                        5299       5594       5594       5593       5592
+  Node pairs, IF_EQ                               72       1164       1164       1164        479
+  Node pairs, IF_FFLUSH                            1          1          1          1          1
+  Node pairs, IF_FINISH                            7          5          5          5          5
+  Node pairs, IF_GT                                           6          6          6          1
+  Node pairs, IF_GTE                                        166        150        150         43
+  Node pairs, IF_IF                             5630       7905       7905       7905       7773
+  Node pairs, IF_LOGAND                        10480
+  Node pairs, IF_LOGNOT                            8
+  Node pairs, IF_LOGOR                            26
+  Node pairs, IF_LT                               10          8          8          8          4
+  Node pairs, IF_LTE                               4
+  Node pairs, IF_NEQ                           11194        104        104        104         48
+  Node pairs, IF_NOT                               4         84         84
+  Node pairs, IF_OR                                         422        438        394        193
+  Node pairs, IF_READMEM                           2
+  Node pairs, IF_SEL                                          4         12
+  Node pairs, IF_TASKREF                           3
+  Node pairs, IF_VARREF                         1504      14846      14842      14842       7407
+  Node pairs, IF_XOR                                                     2          2          1
+  Node pairs, INITIAL_ASSIGN                       2        372
+  Node pairs, INITIAL_ASSIGNDLY                    1
+  Node pairs, INITIAL_BEGIN                       30
+  Node pairs, INITIAL_READMEM                                 1
+  Node pairs, LOGAND_COND                          1
+  Node pairs, LOGAND_CONST                       122
+  Node pairs, LOGAND_EQ                         6728
+  Node pairs, LOGAND_GT                           46
+  Node pairs, LOGAND_GTE                          51
+  Node pairs, LOGAND_LOGAND                     9219
+  Node pairs, LOGAND_LOGNOT                     2407
+  Node pairs, LOGAND_LOGOR                      1140
+  Node pairs, LOGAND_LT                           11
+  Node pairs, LOGAND_LTE                         135
+  Node pairs, LOGAND_NEQ                        7086
+  Node pairs, LOGAND_SELBIT                      312
+  Node pairs, LOGAND_VARREF                    20756
+  Node pairs, LOGNOT_CONST                         6
+  Node pairs, LOGNOT_EQ                            1
+  Node pairs, LOGNOT_SELBIT                     1348
+  Node pairs, LOGNOT_VARREF                     2019
+  Node pairs, LOGOR_COND                           4
+  Node pairs, LOGOR_EQ                           353
+  Node pairs, LOGOR_GT                            26
+  Node pairs, LOGOR_GTE                            2
+  Node pairs, LOGOR_LOGAND                      1817
+  Node pairs, LOGOR_LOGNOT                       909
+  Node pairs, LOGOR_LOGOR                       1502
+  Node pairs, LOGOR_LT                            20
+  Node pairs, LOGOR_NEQ                          341
+  Node pairs, LOGOR_SELBIT                        56
+  Node pairs, LOGOR_VARREF                      2450
+  Node pairs, LTE_AND                                                              76         24
+  Node pairs, LTE_CCAST                                                             2
+  Node pairs, LTE_COND                             1          1          2          2
+  Node pairs, LTE_CONST                          155       1474       2112       2120        416
+  Node pairs, LTE_EXTEND                                      2          2
+  Node pairs, LTE_OR                                                             1816        296
+  Node pairs, LTE_SEL                                      1261       1884
+  Node pairs, LTE_SELEXTRACT                      72
+  Node pairs, LTE_VARREF                         232        276        300        300        124
+  Node pairs, LTE_XOR                              4         16         16         16          8
+  Node pairs, LT_AND                                                               70         24
+  Node pairs, LT_CCAST                                                           3034       1486
+  Node pairs, LT_CONCAT                                      10         12
+  Node pairs, LT_CONST                            37       3031       3072       3072       1494
+  Node pairs, LT_OR                                                                34         17
+  Node pairs, LT_SEL                                         83         92
+  Node pairs, LT_SELEXTRACT                       79
+  Node pairs, LT_VARREF                          182       3084       3124         90         35
+  Node pairs, LT_XOR                               8         34         44         44         12
+  Node pairs, MODDIV_CONST                         1          2          3          3          1
+  Node pairs, MODDIV_VARREF                        1          2          3          3          1
+  Node pairs, MODULE_VAR                          73          1          1          1
+  Node pairs, MULS_CCAST                                                          760
+  Node pairs, MULS_CONST                                    520        432
+  Node pairs, MULS_VARREF                                   520        432        760
+  Node pairs, MUL_CCAST                                                            10          2
+  Node pairs, MUL_CONST                          491          3          4
+  Node pairs, MUL_EXTEND                                     37         64
+  Node pairs, MUL_REPLICATE                        3
+  Node pairs, MUL_VARREF                         496                               58          8
+  Node pairs, NEGATE_CCAST                                                       2088       1587
+  Node pairs, NEGATE_VARREF                        3         17         26         26          4
+  Node pairs, NEQ_AND                              1          5          6       2164        853
+  Node pairs, NEQ_CCAST                                                          8054       3951
+  Node pairs, NEQ_COND                                       24         24         18          8
+  Node pairs, NEQ_CONST                        18615      10671      11024      11028       5146
+  Node pairs, NEQ_NOT                                         2          2
+  Node pairs, NEQ_OR                                                                2          1
+  Node pairs, NEQ_REPLICATE                        1
+  Node pairs, NEQ_SEL                                      1924       2152
+  Node pairs, NEQ_SELBIT                          14
+  Node pairs, NEQ_SELEXTRACT                    1068
+  Node pairs, NEQ_VARREF                       17571       8832       8958        908        437
+  Node pairs, NETLIST_CFILE                                                         1
+  Node pairs, NETLIST_MODULE                       1          1          1          1
+  Node pairs, NETLIST_TYPETABLE                    1          1          1          1
+  Node pairs, NOT_AND                            703       9828      11678      12382       2458
+  Node pairs, NOT_ARRAYSEL                                    2          2         12          2
+  Node pairs, NOT_CCAST                                                         20822       6700
+  Node pairs, NOT_COND                                                             16          2
+  Node pairs, NOT_NEGATE                                                           64         16
+  Node pairs, NOT_OR                               2       1201       2050       2050        159
+  Node pairs, NOT_REPLICATE                                  48         64
+  Node pairs, NOT_SEL                                      6919       7884
+  Node pairs, NOT_SELBIT                          99
+  Node pairs, NOT_SELEXTRACT                       2
+  Node pairs, NOT_SHIFTL                                     10         16         53         53
+  Node pairs, NOT_SHIFTR                           1          6         10       5026       1490
+  Node pairs, NOT_VARREF                         930      14969      18087         56         14
+  Node pairs, NOT_WORDSEL                                                        1282        619
+  Node pairs, OR_AND                              10       7335       8987      21725      10470
+  Node pairs, OR_CCAST                                                          23743       4572
+  Node pairs, OR_COND                                        40         56        108         25
+  Node pairs, OR_CONST                                                           5046       2252
+  Node pairs, OR_EQ                                        4295       4475       4515       2018
+  Node pairs, OR_GT                                         949       1420       1420        239
+  Node pairs, OR_GTE                                          4          4          4          2
+  Node pairs, OR_LT                                          47         58         58         18
+  Node pairs, OR_LTE                                        930       1398       1398        231
+  Node pairs, OR_NEQ                                        908       1028        986        386
+  Node pairs, OR_NOT                                       7996      13067      13077       1447
+  Node pairs, OR_OR                                4      11965      15199      23625       7471
+  Node pairs, OR_SEL                                        433        622
+  Node pairs, OR_SELBIT                           48
+  Node pairs, OR_SELEXTRACT                        5
+  Node pairs, OR_SHIFTL                                       6          8      19190       6575
+  Node pairs, OR_SHIFTR                            1          6         10      10706       3597
+  Node pairs, OR_VARREF                         3398      14096      20794         78         24
+  Node pairs, OR_WORDSEL                                                            5          1
+  Node pairs, OR_XOR                                                                8
+  Node pairs, PACKAGE_SCOPE                                   1          1          1
+  Node pairs, PACKAGE_TASK                         1
+  Node pairs, PIN_CONST                         1021
+  Node pairs, PIN_LOGNOT                           2
+  Node pairs, PIN_REPLICATE                        1
+  Node pairs, PIN_SELBIT                         396
+  Node pairs, PIN_SELEXTRACT                      23
+  Node pairs, PIN_VARREF                        5122
+  Node pairs, RANGE_CONST                      10420         46         46         46
+  Node pairs, RANGE_SUB                          105
+  Node pairs, RANGE_VARREF                         5
+  Node pairs, READMEM_CONST                                   3          3          3
+  Node pairs, READMEM_VARREF                       8          1          1          1
+  Node pairs, REDOR_SELEXTRACT                     1
+  Node pairs, REDOR_VARREF                                    4          4
+  Node pairs, REPLICATE_AND                                 181        189
+  Node pairs, REPLICATE_CONCAT                   612
+  Node pairs, REPLICATE_CONST                    704        947       1129
+  Node pairs, REPLICATE_DIV                        9
+  Node pairs, REPLICATE_LOGAND                     2
+  Node pairs, REPLICATE_OR                                  325        325
+  Node pairs, REPLICATE_SEL                                 441        615
+  Node pairs, REPLICATE_SELBIT                    73
+  Node pairs, REPLICATE_VARREF                    14
+  Node pairs, SCOPENAME_TEXT                               1450       1450       1450       1450
+  Node pairs, SCOPE_CFUNC                                     2          2
+  Node pairs, SCOPE_VARSCOPE                                  2          2
+  Node pairs, SELBIT_ADD                         499
+  Node pairs, SELBIT_ATTROF                     4484
+  Node pairs, SELBIT_CONST                      3872
+  Node pairs, SELBIT_REPLICATE                     1
+  Node pairs, SELBIT_SELBIT                       63
+  Node pairs, SELBIT_SUB                           2
+  Node pairs, SELBIT_VARREF                     4531
+  Node pairs, SELEXTRACT_ATTROF                 8451
+  Node pairs, SELEXTRACT_CONST                 16800
+  Node pairs, SELEXTRACT_SELBIT                   35
+  Node pairs, SELEXTRACT_SUB                      87
+  Node pairs, SELEXTRACT_VARREF                 8431
+  Node pairs, SEL_ADD                                      2160       2096
+  Node pairs, SEL_ARRAYSEL                                  218        218          1          1
+  Node pairs, SEL_CCAST                                                             1          1
+  Node pairs, SEL_CONCAT                                      6         10
+  Node pairs, SEL_COND                                        4          4
+  Node pairs, SEL_CONST                          660     115358     120892          1          1
+  Node pairs, SEL_EXTEND                                    116        150
+  Node pairs, SEL_MUL                                        16         26
+  Node pairs, SEL_MULS                                      520        432
+  Node pairs, SEL_SEL                                        24         24
+  Node pairs, SEL_TESTPLUSARGS                                3          3
+  Node pairs, SEL_TIME                           330        329        329
+  Node pairs, SEL_VARREF                                  54961      57742
+  Node pairs, SENITEM_VARREF                    3394          4
+  Node pairs, SENTREE_SENITEM                    482          6
+  Node pairs, SFORMATF_ADD                                    3          3
+  Node pairs, SFORMATF_AND                                    1          1       1159       1159
+  Node pairs, SFORMATF_CCAST                                                        8          8
+  Node pairs, SFORMATF_CONCAT                                 1          1
+  Node pairs, SFORMATF_COND                        2          8          8          7          7
+  Node pairs, SFORMATF_CONST                     338
+  Node pairs, SFORMATF_DIV                                    1          1          1          1
+  Node pairs, SFORMATF_EXTEND                                14         14
+  Node pairs, SFORMATF_LOGOR                       1
+  Node pairs, SFORMATF_OR                                     1          1        232        232
+  Node pairs, SFORMATF_REPLICATE                   1
+  Node pairs, SFORMATF_SCOPENAME                 285        725        725        725        725
+  Node pairs, SFORMATF_SEL                                 1384       1384
+  Node pairs, SFORMATF_SELBIT                    116
+  Node pairs, SFORMATF_SELEXTRACT               1251
+  Node pairs, SFORMATF_SIGNED                      3
+  Node pairs, SFORMATF_VARREF                    648        530        530        533        533
+  Node pairs, SFORMATF_WORDSEL                                                      3          3
+  Node pairs, SHIFTL_ADD                                      8          8          8          4
+  Node pairs, SHIFTL_AND                                                          560        262
+  Node pairs, SHIFTL_CCAST                                                      21085       7737
+  Node pairs, SHIFTL_CONCAT                                  11         14
+  Node pairs, SHIFTL_COND                                                          52         13
+  Node pairs, SHIFTL_CONST                         7         40         54      29047      10942
+  Node pairs, SHIFTL_EQ                                                             3          1
+  Node pairs, SHIFTL_EXTEND                                  17         28
+  Node pairs, SHIFTL_NEGATE                                                       396         93
+  Node pairs, SHIFTL_NEQ                                                           42          8
+  Node pairs, SHIFTL_NOT                                                          390        183
+  Node pairs, SHIFTL_OR                                                            25          7
+  Node pairs, SHIFTL_REPLICATE                     1
+  Node pairs, SHIFTL_SEL                                     38         44
+  Node pairs, SHIFTL_SELEXTRACT                    8
+  Node pairs, SHIFTL_VARREF                        8         12         20        146         38
+  Node pairs, SHIFTL_WORDSEL                                                     6594       2732
+  Node pairs, SHIFTR_ADD                                                         1168        432
+  Node pairs, SHIFTR_AND                                                          574         72
+  Node pairs, SHIFTR_ARRAYSEL                                                     114         57
+  Node pairs, SHIFTR_CCAST                                                      15354       3350
+  Node pairs, SHIFTR_COND                                                          52         13
+  Node pairs, SHIFTR_CONST                         1          6         10      41158      13811
+  Node pairs, SHIFTR_MULS                                                          24
+  Node pairs, SHIFTR_OR                                                            96         24
+  Node pairs, SHIFTR_SHIFTL                                                         5          1
+  Node pairs, SHIFTR_VARREF                        5         30         50      14846       6354
+  Node pairs, SHIFTR_WORDSEL                                                     9641       3514
+  Node pairs, SIGNED_CONST                       361
+  Node pairs, SUB_ADD                             18
+  Node pairs, SUB_CCAST                                                            28          4
+  Node pairs, SUB_CONST                          208         18         22          8          4
+  Node pairs, SUB_OR                                                               32         16
+  Node pairs, SUB_SEL                                        32         32
+  Node pairs, SUB_SELEXTRACT                      16
+  Node pairs, SUB_SHIFTL                           2          8          8          8          4
+  Node pairs, SUB_VARREF                         202         70         82         68         26
+  Node pairs, TASKREF_ARG                          3
+  Node pairs, TASK_VAR                             2
+  Node pairs, TOPSCOPE_SCOPE                                  1          1          1
+  Node pairs, TOPSCOPE_SENTREE                                1
+  Node pairs, TRACEINC_ADD                                  208        414         68
+  Node pairs, TRACEINC_AND                                 1837       3010      11869
+  Node pairs, TRACEINC_ARRAYSEL                              22         14         10
+  Node pairs, TRACEINC_ASSIGN                                                     130
+  Node pairs, TRACEINC_CCAST                                                      288
+  Node pairs, TRACEINC_CONCAT                               310        608
+  Node pairs, TRACEINC_COND                                 563        986        834
+  Node pairs, TRACEINC_CONST                               5901         97         91
+  Node pairs, TRACEINC_DIV                                    1          2          2
+  Node pairs, TRACEINC_EQ                                    49         40         40
+  Node pairs, TRACEINC_EXTEND                               191        350
+  Node pairs, TRACEINC_GT                                    87        142        142
+  Node pairs, TRACEINC_GTE                                   12         24         24
+  Node pairs, TRACEINC_LT                                    11         22         22
+  Node pairs, TRACEINC_LTE                                   57        114        114
+  Node pairs, TRACEINC_MODDIV                                 1          2          2
+  Node pairs, TRACEINC_MUL                                    4          8          2
+  Node pairs, TRACEINC_NEGATE                                 2          4         12
+  Node pairs, TRACEINC_NEQ                                    6          6          8
+  Node pairs, TRACEINC_NOT                                 2706       3160         14
+  Node pairs, TRACEINC_OR                                  1891       3710       2006
+  Node pairs, TRACEINC_REDOR                                  2          2
+  Node pairs, TRACEINC_REPLICATE                             20         40
+  Node pairs, TRACEINC_SEL                                 5627       2927
+  Node pairs, TRACEINC_SHIFTL                                10         20          6
+  Node pairs, TRACEINC_SHIFTR                                 1          2          2
+  Node pairs, TRACEINC_SUB                                    4          8          4
+  Node pairs, TRACEINC_VARREF                             12345      11782      11924
+  Node pairs, TRACEINC_WORDSEL                                                     10
+  Node pairs, TRACEINC_XOR                                    5         10         10
+  Node pairs, TYPETABLE_BASICDTYPE                 1          1          1          1
+  Node pairs, UNPACKARRAYDTYPE_BASICDTYPE         16
+  Node pairs, UNPACKARRAYDTYPE_RANGE              16         23         23         23
+  Node pairs, UNSIGNED_VARREF                      2
+  Node pairs, VAR_ADD                              2
+  Node pairs, VAR_BASICDTYPE                   16890
+  Node pairs, VAR_COND                             1
+  Node pairs, VAR_CONST                           36
+  Node pairs, VAR_UNPACKARRAYDTYPE                16
+  Node pairs, WHILE_ASSIGN                         7          8          8         12
+  Node pairs, WHILE_BEGIN                          3
+  Node pairs, WHILE_GT                                        3          3          3
+  Node pairs, WHILE_GTE                                       1          1          1
+  Node pairs, WHILE_LT                             3
+  Node pairs, WHILE_LTE                            2                                2
+  Node pairs, WORDSEL_AND                                                         328
+  Node pairs, WORDSEL_ARRAYSEL                                                    214        114
+  Node pairs, WORDSEL_CONST                                                     40613      16100
+  Node pairs, WORDSEL_SHIFTR                                                        2          2
+  Node pairs, WORDSEL_VARREF                                                    40729      15988
+  Node pairs, XOR_CCAST                                                             8          2
+  Node pairs, XOR_CONST                           12         50         60         60         20
+  Node pairs, XOR_OR                                                                4
+  Node pairs, XOR_SEL                                       440        440
+  Node pairs, XOR_SELBIT                         440
+  Node pairs, XOR_SHIFTR                                                          440
+  Node pairs, XOR_VARREF                          18         80        104        100         30
+  Node pairs, XOR_WORDSEL                                                           8
+  Node pairs, XOR_XOR                            344        344        344        344
+
+  Var space, non-arrays, bytes                     0      22860      17844      25872       5055
+  Var space, scoped, bytes                                22803      17787
+
+  Vars, clock attribute                            0          2          2          2          0
+  Vars, unpacked arrayed                           0         66         66         66          0
+  Vars, width     1                                        5370       4890       4890        494
+  Vars, width     2                                         241        212        212         82
+  Vars, width     3                                         419        393        393        124
+  Vars, width     4                                         152        123        123          9
+  Vars, width     5                                          12         11         11          1
+  Vars, width     6                                         239        186        186         66
+  Vars, width     7                                           4          2          2
+  Vars, width     8                                         226        168        168         17
+  Vars, width     9                                          14         11         11          4
+  Vars, width    10                                          78         63         63         11
+  Vars, width    12                                          63         49         49          3
+  Vars, width    13                                           1          1          1
+  Vars, width    14                                           4          3          3          1
+  Vars, width    16                                          35         33         33
+  Vars, width    21                                           1          1          1
+  Vars, width    23                                           3          3          3          1
+  Vars, width    24                                          23         17         17          4
+  Vars, width    27                                           5          4          4          1
+  Vars, width    31                                           3          2          2
+  Vars, width    32                                         937        900        903          4
+  Vars, width    33                                           1          1          1
+  Vars, width    34                                           1          1          1
+  Vars, width    42                                          22         14         14          2
+  Vars, width    48                                           6          6          6          3
+  Vars, width    51                                           3          3          3
+  Vars, width    54                                          11          7          7          1
+  Vars, width    64                                         263        222        222          6
+  Vars, width    66                                           1          1          1
+  Vars, width    68                                           2          1          1
+  Vars, width    71                                         152        104        104         14
+  Vars, width    73                                         138         83         83          7
+  Vars, width    96                                                               166        114
+  Vars, width    97                                         280        166        166         10
+  Vars, width    98                                           1          1          1
+  Vars, width    99                                          11          7          7
+  Vars, width   104                                           4          2          2
+  Vars, width   128                                          26         17        262        134
+  Vars, width   138                                           2          1          1
+  Vars, width   144                                           1          1          1
+  Vars, width   160                                                                 4
+  Vars, width   170                                           2          1          1
+  Vars, width   171                                           3          2          2
+  Vars, width   192                                                                10
+  Vars, width   256                                           9          6         19          4
+  Vars, width   257                                           3          2          2
+  Vars, width   288                                                                 8          1
+  Vars, width   306                                           3          2          2
+  Vars, width   354                                           3          2          2
+  Vars, width   384                                                                12
+  Vars, width   480                                                                 2
+  Vars, width   512                                           3          2          8

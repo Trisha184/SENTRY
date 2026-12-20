@@ -1,0 +1,6 @@
+make --dry-run --always-make --keep-going --print-directory
+make: Entering directory `/Users/kshitijraj/Study /AISS Phase II/Code/SENTRY'
+make: Leaving directory `/Users/kshitijraj/Study /AISS Phase II/Code/SENTRY'
+ 
+make: *** No targets specified and no makefile found.  Stop.
+

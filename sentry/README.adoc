@@ -1,0 +1,209 @@
+
+// ================================================================
+// SECTION
+== SENTRY : A Security Engine Infrastructure for Trusted and Resilient Systems
+
+SENTRY is a security architecture that systematically invokes existing supply chain security countermeasures developed as individual approaches to thwart supply chain vulnerabilities in a streamlined manner inside an SoC environment.
+
+// ================================================================
+// SECTION
+
+== CPU microarchitecture and options
+
+SENTRY is based on Flute, one of a family of free and open-source RISC-V CPUs from
+Bluespec, Inc.  (https://bluespec.com[]) For a description of the
+family, see Section <<CPU_Family>>.
+
+Flute's microarchitecture is a 5-stage, in-order pipeline.  The source
+code is highly parameterized to produce hundreds of variants, ranging
+from a small, bare-metal RV32 CPU to a medium-size, Linux-capable RV64
+CPUs with multiple privilege levels.
+There is a sketch of the module hierarchy in `Doc/Microarchitecture/Microarchitecture.pdf`.
+
+=== RISC-V ISA Spec options
+
+* RV32I or RV64I
+* Optional ISA A (Atomic instructions)
+* Optional ISA C (Compressed instructions)
+* Optional ISA M (Integer multiply and divide)
+* Optional ISA F (Single-precision IEEE floating point) +
+  Optional ISA D (Double-precision IEEE floating point)
+    ** For F and D, optional hardare divider (or trap on divide instructions)
+* Optional Privileged Architecture MU (Machine and User levels) or MSU
+  (Machine, Supervisor and User Levels)
+    ** For RV32, Privilege S implements the Sv32 Virtual Memory scheme
+    ** For RV64, Privilege S implements the Sv39 Virtual Memory scheme
+
+// ----------------------------------------------------------------
+// SUBSECTION
+== SoC Components
+The SoC surrounding the core is based on an AMBA AXI4 interconnect, to
+which is connected a boot ROM model, a DRAM memory model, a UART
+model for serial communication, GPIO for secuer handshaking during the boot process, a PUF Control
+Module which performs authentication sequences for IPs in the SoC, a logic locking module
+which implements locking and unlocking of an obfuscated IP in the SoC.  
+The interconnect is parameterized for
+the number of M (Manager) and S (Subordinate) ports, so one can attach
+more memories, peripherals, or accelerators (needs recompilation).
+
+The system is run in simulation by loading the DRAM memory model with
+a data from a standard Verilog "`Mem Hex`" file (hexadecimal memory
+contents), which can be produced from a RISC-V ELF binary file.
+
+// ----------------------------------------------------------------
+// SUBSECTION
+== Simulation quick start guide
+The project contains testbenches, test sources and scripts to quickly start the SCR1 simulation. Before starting the simulation, make sure you have:
+
+* installed RISC-V GCC toolchain,
+* installed one of the supported simulators,
+* initialized submodules with test sources.
+
+// ----------------------------------------------------------------
+// SECTION
+== Requirements
+// ----------------------------------------------------------------
+// SUBSECTION
+== Operating system
+
+GCC toolchain and make-scripts are supported by most popular Linux-like operating systems.
+To run from Windows you can use an additional compatibility layer, such as WSL or Cygwin.
+
+// ----------------------------------------------------------------
+// SUBSECTION
+
+== RISC-V GCC toolchain
+
+RISC-V GCC toolchain is required to compile the software. You can use pre-built binaries or build the toolchain from scratch.
+
+// ----------------------------------------------------------------
+// SUBSECTION
+== Using pre-built binaries by UF Nelms
+
+We provide the pre-built binaries for the RISCV toolchain. To install, please follow the steps below:
+
+1. Extract the zip file to a folder {For example: /home/David/aiss/} using the command: 
+```
+    tar -xvf riscv-gcc-10.2.0-gb693c14--200904T1226.tar.gz
+```  
+2. Rename riscv-gcc-10.2.0-gb693c14--200904T1226/ to riscv-gcc-toolchain using the command:
+```    
+    mv riscv-gcc-10.2.0-gb693c14--200904T1226 riscv-gcc-toolchain
+```
+3. In your bashrc, add the following line:
+```
+    export PATH=$PATH:/home/David/aiss/riscv-gcc-toolchain/bin
+```
+
+
+
+// ----------------------------------------------------------------
+// SUBSECTION
+== Using pre-built binary tools
+
+Pre-built RISC-V GCC toolchain with support for all SCR1 architectural configurations is available for download from http://syntacore.com/page/products/sw-tools.
+
+1. Download the archive for your platform.
+2. Extract the archive to preferred directory `<GCC_INSTALL_PATH>`.
+3. Add the `<GCC_INSTALL_PATH>/bin` folder to the $PATH environment variable:
+```
+    export PATH=<GCC_INSTALL_PATH>/bin:$PATH
+```
+// ----------------------------------------------------------------
+// SUBSECTION
+== Building tools from source
+
+You can build the RISC-V GCC toolchain from sources, stored in official repo https://github.com/riscv/riscv-gnu-toolchain
+
+Instructions on how to prepare and build the toolchain can be found on https://github.com/riscv/riscv-gnu-toolchain/blob/master/README.md
+
+We recommend using the multilib compiler. Please note that RV32IC, RV32E, RV32EM, RV32EMC, RV32EC architectural configurations are not included in the compiler by default. If you plan to use them, you will need to include the appropriate libraries by yourself before building.
+
+After the building, be sure to add the `<GCC_INSTALL_PATH>/bin` folder to the $PATH environment variable
+
+// ----------------------------------------------------------------
+// SUBSECTION
+== HDL simulators
+
+Currently supported simulators:
+
+* Verilator (last verified version: v4.102)
+* iVerilog
+
+Please note that RTL simulator executables should be in your $PATH variable.
+
+// ----------------------------------------------------------------
+// SECTION
+== Running tests
+
+// ----------------------------------------------------------------
+// SUBSECTION
+=== SoC and simulation top-level, in `src_Testbench/`
+
+The SoC is in `src_Testbench/SoC`.  This includes a boot ROM model, an
+AXI4 interconnect fabric, a memory controller for DRAM, and a UART
+model for serial communications.
+
+The file `SoC/SoC_Map.bsv` specifies the system's address map
+(addresses for memory, boot ROM, CLINT, PLIC, UART, etc.)
+
+The subdirectory `src_Testbench/Fabrics/` contains the code for AXI4 interfaces,
+transactors and fabrics.
+
+Everything in the SoC and below is synthesizable, and can be
+synthesized for FPGA.
+
+The `src_Testbench/Top/` subdirectory is the only part that is meant
+for simulaton only (not synthesizable). It contains a thin layer
+around the SoC to provide a simulation clock and reset, a memory model
+for the DRAM, and connections from the UART to the terminal.
+
+// ----------------------------------------------------------------
+// SUBSECTION
+
+=== ISA tests (in `Tests/`)
+
+The directory `Tests/isa` is a copy of the "`official`" RISC-V ISA
+tests (original is at https://github.com/riscv/riscv-tests[]).  It
+also contains compiled versions of all the tests (each has a RISC-V
+ELF file and an "`objdump`" file that shows its disassemby).
+
+The directory `Tests/elf_to_hex` contains a small C program to convert
+an ELF file to a "`Mem Hex`" memory hexadecimal contents file.
+
+
+To run a single ISA test:
+
+[source]
+----
+cd builds/RV32ACIMU_Flute_verilator
+$ make test
+----
+
+You can run all relevant ISA tests (i.e., all those tests that are
+relevant for the build's chosen ISA options) with:
+
+[source]
+----
+$ make isa_tests
+----
+
+This will spawn multiple parallel processes to run run through all the
+relevant tests.  The `Logs` subdirectory contains a log for each ISA
+test that was run.
+
+=== SENTRY Boot tests (in `Tests/`)
+
+[source]
+----
+cd builds/RV32ACIMU_Flute_verilator
+$ make execute_boot
+----
+* This will initialize all the IP instances in SENTRY.
+* Intitiate the IP PUF-based authentication sequence.
+* Wait for the IP to be authenticated.
+* Initiate the IP logic locking sequence.
+* Wait for the IP to be unlocked.
+* Initiate the handshaking sequence with the TA2 (in development).
+* Perform data transfer using the integrated UART module.
+

@@ -1,0 +1,3 @@
+_start    0x8000006c
+exit      0x800014a8
+tohost    0x80000040
